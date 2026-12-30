@@ -1,0 +1,19 @@
+name: Feature request
+description: Propose an improvement, module, dashboard panel, or check
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Problem / Goal
+      description: What operational or engineering gap should this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Files, modules, checks, or docs to add or update.
+    validations:
+      required: true
